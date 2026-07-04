@@ -1,1 +1,6 @@
-# smart-shopping-agent
+An advanced, production-ready Agentic AI system designed to operate as an autonomous market analyst. The agent intercepts user queries for products, dynamically interacts with external supplier APIs to analyze real-time market pricing, and performs deep validation to evaluate product authenticity. Built with a heavy focus on system resilience, performance, and high availability in enterprise-level environments.
+Key Technical Implementations:
+Asynchronous Orchestration: Built completely with FastAPI using non-blocking asynchronous programming (async/await) and httpx, preventing server thread-blocking during heavy AI reasoning loops.
+Decoupled Background Processing: Leverages FastAPI’s BackgroundTasks to offload complex agentic execution pipelines, returning instant status responses to users while handling processing in the background.
+Infinite Loop & Latency Guardrails: Implements a strict max_iterations constraint within the decision-making loop to mitigate hanging execution states common in autonomous agents.
+Fault-Tolerant Circuit Breaker: Features an automated fallback mechanism that triggers localized historical data caching if external provider APIs exhibit high latency or face timeouts.# smart-shopping-agent
