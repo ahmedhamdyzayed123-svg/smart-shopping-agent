@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  shopping-agent:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - ENVIRONMENT=production
+      
